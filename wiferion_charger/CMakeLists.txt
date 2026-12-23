@@ -65,4 +65,9 @@ if(BUILD_TESTING)
 endif()
 
 ament_export_include_directories(include)
+
+install(FILES LICENSE
+  DESTINATION share/${PROJECT_NAME}
+)
+
 ament_package()
