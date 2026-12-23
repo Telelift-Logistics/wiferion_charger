@@ -11,4 +11,8 @@ rosidl_generate_interfaces(
   "msg/StationaryState.msg"
 )
 
+install(FILES ../LICENSE
+  DESTINATION share/${PROJECT_NAME}
+)
+
 ament_package()
